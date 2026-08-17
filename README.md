@@ -13,7 +13,7 @@ Así, en mi perfil subiré proyectos personales relacionados con estas áreas, e
 
 ## Intereses
 
-Fuera del ámbito técnico, otras actividades que me entretienen en el tiempo libre son la lectura (especialmente novelas clásicas) y el deporte (principalmente correr, ir al gimnasio y el ciclismo).
+Fuera de la tecnología, otras actividades que me entretienen en el tiempo libre son la lectura (especialmente novelas clásicas) y el deporte (principalmente correr, ir al gimnasio y el ciclismo).
 También disfruto todas las actividades relacionadas con el mar, como la playa y la pesca.
 
 ---
