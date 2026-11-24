@@ -1,7 +1,6 @@
 # Buenas! Soy Alberto
 
 Soy recién graduado en Matemáticas.
-Actualmente trabajo de prácticas en consultoría.
 Mis intereses están contenidos sen las Matemáticas y la Programación.
 Así, en mi perfil subiré proyectos personales relacionados con estas áreas, especialmente la Estadística.
 
