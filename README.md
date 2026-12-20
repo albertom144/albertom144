@@ -2,11 +2,11 @@
 
 Soy recién graduado en Matemáticas.
 Mis intereses están contenidos sen las Matemáticas y la Programación.
-Así, en mi perfil subiré proyectos personales relacionados con estas áreas, especialmente la Estadística.
+En mi perfil subiré proyectos personales relacionados con estas áreas, especialmente la Estadística.
 
 ## Habilidades técnicas
 
-- **Lenguajes**: Python, SQL, R, Haskell, Scala.
+- **Lenguajes**: Python, SQL, R, Haskell.
 - **Análisis numérico**: Numpy, Pandas, Scipy, PySpark, Matplotlib.
 - **Otras herramientas**: Linux, Git, LaTeX.
 
